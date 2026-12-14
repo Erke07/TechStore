@@ -73,3 +73,4 @@ h2 { margin-top: 0; }
 .modal-header h2 { margin: 0; }
 @media (max-width: 900px) { .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .site-header { flex-wrap: wrap; } }
 @media (max-width: 600px) { .site-header { padding: .8rem 1rem; } .nav-links { order: 3; width: 100%; justify-content: space-between; gap: .5rem; font-size: .9rem; } .container { width: min(100% - 1.25rem, 1200px); padding-top: 1.25rem; } .filters { grid-template-columns: 1fr; } .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; } .product-image { height: 155px; } .product-info { padding: .7rem; } .card-actions { display: grid; } .detail { grid-template-columns: 1fr; gap: 1rem; } .detail > img { max-height: 320px; } .cart-item { flex-wrap: wrap; } .cart-item > img { width: 65px; height: 65px; } .cart-total { align-items: flex-start; flex-direction: column; } }
+:root[data-theme="dark"] .field-error { color: #ffb4ab; }
