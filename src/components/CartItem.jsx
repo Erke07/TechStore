@@ -1,0 +1,3 @@
+// Displays one cart row and quantity controls.
+import { formatPrice } from '../utils/formatPrice.js';
+export default function CartItem({ item, onRemove, onQuantity }) { return <article className="cart-item"><img src={item.thumbnail} alt={item.title} /><div className="cart-item-info"><h3>{item.title}</h3><p>{formatPrice(item.price)} each</p><label>Quantity<input type="number" min="1" value={item.quantity} onChange={(event) => onQuantity(item.id, Number(event.target.value))} /></label></div><strong>{formatPrice(item.price * item.quantity)}</strong><button className="text-button" onClick={() => onRemove(item.id)}>Remove</button></article>; }
